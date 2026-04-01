@@ -1,0 +1,11 @@
+
+.venv/
+venv/
+*.safetensors
+*.bin
+*.dylib
+*.zip
+*.pt
+*.ckpt
+planfiles/model_data/
+planfiles/hf_data/
