@@ -1,0 +1,8 @@
+transformers==4.49.0
+torch==2.6.0
+pandas==2.2.3
+numpy==1.26.4
+scikit-learn==1.6.1
+datasets==3.3.2
+seqeval==1.2.2
+pytest==8.3.5

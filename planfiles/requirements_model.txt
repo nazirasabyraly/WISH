@@ -1,0 +1,4 @@
+# For download_model.py (local venv). Install: pip install -r requirements_model.txt
+transformers>=4.30.0
+torch>=2.0.0
+safetensors
